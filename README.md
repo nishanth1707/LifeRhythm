@@ -205,6 +205,37 @@ npx cap open android
 Run the project on a physical device or Android emulator.
 
 ---
+## Running the App and Generating an APK
+
+Follow these steps to launch the project in Android Studio, view it on an emulator, and build a shareable APK:
+
+*1. Open Android Studio*
+After running the setup commands, Android Studio will automatically launch.
+
+*2. Wait for the Gradle Build*
+Once Android Studio opens, look at the bottom-right corner of the window. You will see a *Gradle build* process running. Wait for this to complete entirely before moving on to the next steps.
+
+*3. Set Up an Emulator (Virtual Device)*
+Next, you will need to run a virtual device to test the app.
+
+* Locate the *Target Devices* dropdown in the top-middle of the taskbar.
+* If you do not have a device set up yet: Click on *Device Manager* on the right side of the toolbar. Click the *+* icon, select *Create Virtual Device, and choose a phone (preferably the **Pixel 7*). Follow the prompts to finish creating it.
+
+*4. Run the Demo App*
+Select your virtual device from the target dropdown and click the green *Run* button (play icon). The emulator will start, and the demo app will launch on the virtual screen.
+
+*5. Build the APK*
+To create a version of the app you can share with others:
+
+* Go to the menu bar at the top-left and click on *Build*.
+* From the dropdown menu, select *Build Bundle(s) / APK(s)*.
+* Click on *Build APK(s)*.
+
+*6. Locate the Shareable File*
+Wait a few moments for the build to finish. A pop-up notification will appear in the bottom-right corner saying the build was successful. Click *Locate* on that pop-up. This will open your computer's file explorer directly to the newly generated .apk file.
+
+This .apk file is your final application, which can now be shared with others and installed on Android devices.
+
 
 ## 🔮 Future Improvements
 
