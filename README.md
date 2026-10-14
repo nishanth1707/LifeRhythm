@@ -270,6 +270,6 @@ This .apk file is your final application, which can now be shared with others an
 
 **Nishanth M**
 
-Electronics and Instrumentation Engineering
+Electronics and Instrumentation
 
 LifeRhythm is a wearable IoT healthcare project focused on making heart health monitoring more accessible, proactive, and reliable.
